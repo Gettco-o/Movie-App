@@ -1,0 +1,19 @@
+.holder {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background: linear-gradient(135deg, #e0eafc 0%, #cfdef3 100%);
+  
+  /* Flex centering with a safety net for mobile */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  /* Use min-height so it can grow if the form is tall */
+  min-height: 100vh;
+  width: 100%;
+  
+  /* Add padding so the card doesn't touch the screen edges on mobile */
+  padding: 20px 0; 
+  box-sizing: border-box;
+}

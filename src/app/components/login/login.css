@@ -1,0 +1,116 @@
+.container {
+  background: #ffffff;
+  /* Increased padding and much wider max-width */
+  padding: 4rem; 
+  border-radius: 24px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  width: 90%;
+  max-width: 600px; /* Standard wide form width */
+  margin: 20px;
+}
+
+h2 {
+  margin-top: 0;
+  margin-bottom: 2.5rem;
+  font-size: 2.5rem; /* Larger Title */
+  font-weight: 800;
+  text-align: center;
+  letter-spacing: -0.02em;
+  color: #111;
+}
+
+/* Form Layout */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem; /* More breathing room between rows */
+}
+
+/* Labels and Inputs */
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  font-size: 1.1rem; /* Slightly larger labels */
+  font-weight: 600;
+  color: #444;
+}
+
+input {
+  /* Taller inputs for a modern feel */
+  padding: 18px 24px; 
+  border: 2px solid #eee;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  background-color: #f9f9f9;
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+input:focus {
+  background-color: #fff;
+  border-color: #007aff;
+  box-shadow: 0 0 0 5px rgba(0, 122, 255, 0.15);
+}
+
+/* Error Messages */
+.error {
+  color: #e63946;
+  font-size: 0.95rem;
+  margin: 8px 0 0 0;
+  font-weight: 500;
+}
+
+/* Large Submit Button */
+.submit-btn {
+  background-color: #007aff;
+  color: white;
+  padding: 20px; /* Thicker button */
+  border: none;
+  border-radius: 12px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 122, 255, 0.3);
+}
+
+.submit-btn:hover:not(:disabled) {
+  background-color: #0056b3;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 122, 255, 0.4);
+}
+
+.submit-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.submit-btn:disabled {
+  background-color: #bdc3c7;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+/* Hide legacy line breaks */
+br {
+  display: none;
+}
+
+@media screen and (max-width: 768px) {
+      .container {
+            background: #ffffff;
+  /* Use a fluid padding: large on desktop, smaller on mobile */
+  padding: clamp(1.5rem, 5vw, 4rem); 
+  border-radius: 24px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  
+  /* Responsive Width Logic */
+  width: 90%;          /* Occupy 90% of screen on mobile */
+  max-width: 600px;    /* But cap it at 600px on desktop */
+  
+  /* Ensure it doesn't shrink smaller than a readable size */
+  min-width: 280px;    
+  box-sizing: border-box;
+      }
+}

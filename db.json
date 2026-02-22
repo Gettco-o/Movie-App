@@ -1,0 +1,49 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "The Silent Sea",
+      "description": "A gripping space drama.",
+      "year": 2021,
+      "rating": 7.4,
+      "imageUrl": "https://m.media-amazon.com/images/M/MV5BMmRmN2JiMDktNWRkNS00NGYwLWI2ZGEtZTE0ZTc0ZWIwMTUxXkEyXkFqcGc@._V1_.jpg",
+      "genre": "Sci-Fi"
+    },
+    {
+      "id": "2",
+      "title": "Toy Story 5",
+      "description": "Comedy Animated Movie",
+      "year": 2026,
+      "rating": 8.2,
+      "imageUrl": "https://m.media-amazon.com/images/M/MV5BZTI1YTBiNmEtYWUxZi00YzFkLWIzNjMtMmZjMmY2NzM0ZWMzXkEyXkFqcGc@._V1_FMjpg_UY474_.jpg",
+      "genre": "Animation"
+    },
+    {
+      "id": "3",
+      "title": "Neon City",
+      "description": "Cyberpunk thriller.",
+      "year": 2023,
+      "rating": 8.1,
+      "imageUrl": "https://m.media-amazon.com/images/M/MV5BODMzNWNhMzEtYTRkNC00NGY2LWExYWEtMTQyZWZiNzNiYmQ0XkEyXkFqcGc@._V1_.jpg",
+      "genre": "Sci-Fi"
+    },
+    {
+      "id": "4",
+      "title": "Autumn Road",
+      "description": "Roadtrip drama with heart.",
+      "year": 2018,
+      "rating": 7,
+      "imageUrl": "https://m.media-amazon.com/images/M/MV5BZTI1MzlmMGYtMDU0MC00NGZiLWI4ZTMtMzUxZmI0OGFjYjNkXkEyXkFqcGc@._V1_.jpg",
+      "genre": "Drama"
+    },
+    {
+      "id": "56a2",
+      "title": "The Autumn",
+      "description": "A brief description of the autumn",
+      "year": 2020,
+      "rating": 7,
+      "imageUrl": "https://m.media-amazon.com/images/M/MV5BZTI1MzlmMGYtMDU0MC00NGZiLWI4ZTMtMzUxZmI0OGFjYjNkXkEyXkFqcGc@._V1_FMjpg_UY426_.jpg",
+      "genre": "Sci-Fi"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+.movie-detail {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      max-width: 800px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 24px;
+      border-radius: 10px;
+      box-shadow: 0 8px 24px rgba(2, 6, 23, 0.06);
+}
+.movie-detail img {
+      width: 240px;
+      max-width: 400px;
+      height: 240px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+}
+
+.movie-detail .detail-image {
+      width: 100%;
+      max-width: 400px;
+      height: auto;
+      border-radius: 10px;
+      margin-bottom: 20px;
+
+}
+
+.movie-detail h2 {
+      margin: 0 0 12px;
+      font-size: 1.5rem;
+}
+.movie-detail p {
+      color: #666;
+      font-size: 1rem;
+      line-height: 1.5;
+}
+.movie-detail .actions {
+      display: flex;
+      gap: 10px;
+      margin-top: 20px;
+      align-items: center;
+}
+
+.favorite-icon {
+    font-size: 24px;
+    color: #ff6b6b;
+    cursor: pointer;
+}
+
+.details-link {
+    background-color: transparent;
+    border: none;
+    color: #4a97f0;
+    font-size: 14px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.6s;
+}
+.details-link:hover {
+    color: #2a5db0;
+}
+
+.hidden {
+    display: none;
+}

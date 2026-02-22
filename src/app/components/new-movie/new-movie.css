@@ -1,0 +1,149 @@
+:host {
+  --primary: #e50914; /* Netflix Red */
+
+  --card-bg: rgba(255, 255, 255, 0.98);
+}
+
+.registration-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.form-card {
+  background: var(--card-bg);
+  width: 100%;
+  max-width: 800px;
+  border-radius: 20px;
+  padding: 3rem;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+}
+
+.form-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.form-header h2 {
+  font-size: 2.2rem;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.form-header p {
+  color: #666;
+  margin-top: 0.5rem;
+}
+
+/* Grid System for Fields */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Two columns on desktop */
+  gap: 1.5rem;
+}
+
+.full-width {
+  grid-column: span 2;
+}
+
+/* Mobile Responsiveness for Grid */
+@media (max-width: 600px) {
+  .form-grid {
+    grid-template-columns: 1fr; /* Stack on mobile */
+  }
+  .full-width {
+    grid-column: span 1;
+  }
+  .form-card {
+    padding: 1.5rem;
+  }
+}
+
+/* Field Styling */
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+input, textarea, select {
+  padding: 12px 16px;
+  border: 2px solid #eee;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  border-color: #007aff;
+  box-shadow: 0 0 0 4px rgba(229, 9, 20, 0.1);
+}
+
+/* Error Handling */
+.error-text {
+  color: var(--primary);
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.alert-error {
+  background: #fff5f5;
+  border-left: 5px solid var(--primary);
+  padding: 1rem;
+  margin-bottom: 2rem;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Action Buttons */
+.form-actions {
+  margin-top: 2.5rem;
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+}
+
+button {
+  padding: 12px 28px;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.btn-primary {
+  background: #007aff;
+  color: white;
+  border: none;
+  flex: 2;
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 2px solid #ddd;
+  color: #666;
+  flex: 1;
+}
+
+button:hover:not(:disabled) {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}

@@ -1,0 +1,34 @@
+/* Container for the page */
+.all-movies-container {
+    padding: 24px 40px;
+    margin-top: 48px;
+}
+
+/* Product grid */
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    justify-items: center;
+    align-items: start;
+}
+
+@media (max-width: 900px) {
+    .movie-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 520px) {
+    .movie-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Empty state */
+.empty-panel {
+    text-align: center;
+    padding: 32px 16px;
+    color: #555;
+}
+.empty-panel h3 { margin: 0 0 8px 0; }
